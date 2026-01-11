@@ -1,0 +1,8 @@
+void main(){
+int x;
+if(x || 1){
+x;
+}else{
+1;
+}
+}

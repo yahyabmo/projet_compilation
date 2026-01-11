@@ -1,0 +1,12 @@
+int x; 
+int y; 
+
+void main() {
+x = 10;
+if (x == 10) {
+x = 0;
+}
+if (x > 5) {
+y = 1;
+}
+}
